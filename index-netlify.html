@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lambagram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Боковая панель с чатами -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>Lambagram</h1>
+                <button class="new-chat-btn" onclick="createNewChat()">+</button>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Поиск чатов..." id="searchInput">
+            </div>
+            <div class="chat-list" id="chatList">
+                <!-- Чаты будут добавлены динамически -->
+            </div>
+        </div>
+
+        <!-- Основная область чата -->
+        <div class="chat-area">
+            <div class="chat-header">
+                <div class="chat-user-info">
+                    <div class="avatar">Д</div>
+                    <div class="user-details">
+                        <div class="user-name">Друг</div>
+                        <div class="user-status">в сети</div>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button class="action-btn">📞</button>
+                    <button class="action-btn">📹</button>
+                    <button class="action-btn">⋮</button>
+                </div>
+            </div>
+
+            <div class="messages-container" id="messagesContainer">
+                <!-- Сообщения будут добавлены динамически -->
+            </div>
+
+            <div class="message-input-area">
+                <button class="attach-btn">📎</button>
+                <div class="input-container">
+                    <input type="text" id="messageInput" placeholder="Напишите сообщение..." onkeypress="handleKeyPress(event)">
+                    <button class="emoji-btn">😊</button>
+                </div>
+                <button class="send-btn" onclick="sendMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-netlify.js"></script>
+</body>
+</html>

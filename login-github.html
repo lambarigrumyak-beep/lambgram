@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в Lambagram</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo">
+                <h1>Lambagram</h1>
+                <p>Войдите в свой аккаунт</p>
+            </div>
+            
+            <form class="login-form" id="loginForm">
+                <div class="input-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required placeholder="Введите пароль">
+                    <button type="button" class="toggle-password" onclick="togglePassword()">👁️</button>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="remember">
+                        <span class="checkmark"></span>
+                        Запомнить меня
+                    </label>
+                    <a href="#" class="forgot-password">Забыли пароль?</a>
+                </div>
+                
+                <button type="submit" class="login-btn">Войти</button>
+                
+                <div class="divider">
+                    <span>или</span>
+                </div>
+                
+                <button type="button" class="register-btn" onclick="showRegister()">Создать аккаунт</button>
+            </form>
+            
+            <!-- Форма регистрации -->
+            <form class="register-form hidden" id="registerForm">
+                <div class="input-group">
+                    <label for="regName">Имя</label>
+                    <input type="text" id="regName" name="name" required placeholder="Ваше имя">
+                </div>
+                
+                <div class="input-group">
+                    <label for="regEmail">Электронная почта</label>
+                    <input type="email" id="regEmail" name="email" required placeholder="example@mail.com">
+                </div>
+                
+                <div class="input-group">
+                    <label for="regPassword">Пароль</label>
+                    <input type="password" id="regPassword" name="password" required placeholder="Минимум 6 символов">
+                </div>
+                
+                <div class="input-group">
+                    <label for="confirmPassword">Подтвердите пароль</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Повторите пароль">
+                </div>
+                
+                <button type="submit" class="login-btn">Зарегистрироваться</button>
+                
+                <button type="button" class="back-btn" onclick="showLogin()">Уже есть аккаунт? Войти</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="login-firebase.js"></script>
+</body>
+</html>
